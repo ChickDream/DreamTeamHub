@@ -24,9 +24,9 @@ window.PROJECTS = [
     author: "Jordan",
   },
   {
-    title: "Tanks",
+    title: "Tank Duel",
     description: "shoot your friends and enemies",
-    subdomain: "tanks",
+    subdomain: "tankduel",
     image: "images/projects/tank.png",
     author: "Sean",
   },

@@ -25,7 +25,7 @@ const SITES = [
   "https://profile.dreamteamhub.ca/",
   "https://bomberman.dreamteamhub.ca/",
   "https://canyourpet.dreamteamhub.ca/",
-  "https://tanks.dreamteamhub.ca/",
+  "https://tankduel.dreamteamhub.ca/",
   "https://tsumego.dreamteamhub.ca/",
   "https://flappyduel.dreamteamhub.ca/",
   "https://mahjongmania.dreamteamhub.ca/",
