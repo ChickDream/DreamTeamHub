@@ -31,6 +31,7 @@ const SITES = [
   "https://mahjongmania.dreamteamhub.ca/",
   "https://blobsoccer.dreamteamhub.ca/",
   "https://mineduel.dreamteamhub.ca/",
+  "https://animalduel.dreamteamhub.ca/",
   "https://prairietycoon.dreamteamhub.ca/",
 ];
 

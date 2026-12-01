@@ -70,4 +70,10 @@ window.PROJECTS = [
     subdomain: "liargame",
     image: "images/projects/liargame.svg",
   },
+  {
+    title: "Animal Duel",
+    description: "guard your eggs",
+    subdomain: "animalduel",
+    image: "images/projects/animalduel.png",
+  },
 ];
